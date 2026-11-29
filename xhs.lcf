@@ -129,56 +129,55 @@ https://raw.githubusercontent.com/xhs134/surge/main/115pan.list, policy=DIRECT, 
 # 91Short
 https://raw.githubusercontent.com/xhs134/surge/main/91short.list, policy=DIRECT, tag=91Short, enabled=true
 # WeChat
-https://www.nsloon.com/openloon/import?rules=https://rule.kelee.one/Loon/WeChat.lsr, policy=DIRECT, tag=WeChat, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/WeChat_rules_5a1a50742ab40ca3.list, policy=DIRECT, tag=WeChat, enabled=true
 # Microsoft
-https://www.nsloon.com/openloon/import?rules=https://rule.kelee.one/Loon/Microsoft.lsr, policy=Microsoft, tag=Microsoft, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_rules_7fd3d40967dabeef.list, policy=Microsoft, tag=Microsoft, enabled=true
 # Telegram
-https://www.nsloon.com/openloon/import?rules=https://rule.kelee.one/Loon/Telegram.lsr, policy=Telegram, tag=Telegram, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Telegram_rules_4acef626d1aec7ca.list, policy=Telegram, tag=Telegram, enabled=true
 # YouTube
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/YouTube/YouTube.list, policy=YouTube, tag=YouTube, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/YouTube_rules_329ca26de78c21fe.list, policy=YouTube, tag=YouTube, enabled=true
 # TikTok
-https://www.nsloon.com/openloon/import?rules=https://rule.kelee.one/Loon/TikTok.lsr, policy=TikTok, tag=TikTok, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/TikTok_rules_f1418ba5f368c034.list, policy=TikTok, tag=TikTok, enabled=true
 # X（Twitter）
-https://www.nsloon.com/openloon/import?rules=https://rule.kelee.one/Loon/Twitter.lsr, policy=X, tag=X, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Twitter_rules_0924ca0971e18745.list, policy=X, tag=X, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Grok_rules_1686b96ebfe522d0.list, policy=X, tag=Grok, enabled=true
 # Ai.yaml（ddgksf2013 的 AI 规则包）按用户要求仅取其中 xAI/Grok 两条，已内嵌到上方 [Rule] 段（走 X 组）；原 YAML 地址 Loon 无法解析，故不在此处引用
 # Spotify
-https://www.nsloon.com/openloon/import?rules=https://rule.kelee.one/Loon/Spotify.lsr, policy=Spotify, tag=Spotify, enabled=true
-https://www.nsloon.com/openloon/import?rules=https://rule.kelee.one/Loon/Claude.lsr, policy=Claude, tag=Claude, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Spotify_rules_f68f1309f01d1ad3.list, policy=Spotify, tag=Spotify, enabled=true
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/Claude/Claude.list, policy=Claude, tag=Claude, enabled=true
 # Muse
 https://raw.githubusercontent.com/xhs134/surge/refs/heads/main/muse.list, policy=Muse, tag=Muse, enabled=true
 # ChatGPT
-https://www.nsloon.com/openloon/import?rules=https://rule.kelee.one/Loon/OpenAI.lsr, policy=OpenAi, tag=OpenAi, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/OpenAI_rules_f362ba1006ae0e0c.list, policy=OpenAi, tag=OpenAi, enabled=true
 # Gemini
-https://www.nsloon.com/openloon/import?rules=https://rule.kelee.one/Loon/Gemini.lsr, policy=Gemini, tag=Gemini, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Gemini_rules_8da136e527c6fa11.list, policy=Gemini, tag=Gemini, enabled=true
 # Apple Intelligence
 https://raw.githubusercontent.com/xhs134/surge/refs/heads/main/AppleIntelligence, policy=Apple Intelligence, tag=AppleIntelligence, enabled=true
 # Netflix
-https://www.nsloon.com/openloon/import?rules=https://rule.kelee.one/Loon/Netflix.lsr, policy=Netflix, tag=Netflix, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Netflix_rules_56d52a775e1c2240.list, policy=Netflix, tag=Netflix, enabled=true
 # Disney+
-https://www.nsloon.com/openloon/import?rules=https://rule.kelee.one/Loon/Disney.lsr, policy=Disneyᐩ, tag=Disney, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Disney_rules_2b565301c4989fb0.list, policy=Disneyᐩ, tag=Disney, enabled=true
 # Google
-https://www.nsloon.com/openloon/import?rules=https://rule.kelee.one/Loon/Google.lsr, policy=Google, tag=Google, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Google_rules_0804a8c31c599a1e.list, policy=Google, tag=Google, enabled=true
 # GitHub
-https://www.nsloon.com/openloon/import?rules=https://rule.kelee.one/Loon/GitHub.lsr, policy=Github, tag=Github, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/GitHub_rules_02fb1aed89680882.list, policy=Github, tag=Github, enabled=true
 # SpeedTest
-https://www.nsloon.com/openloon/import?rules=https://rule.kelee.one/Loon/Speedtest.lsr, policy=SpeedTest, tag=SpeedTest, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Speedtest_rules_6431e293aaca07be.list, policy=SpeedTest, tag=SpeedTest, enabled=true
 # Apple
-https://www.nsloon.com/openloon/import?rules=https://rule.kelee.one/Loon/Apple.lsr, policy=Apple, tag=Apple, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Apple/Apple_Domain.list, policy=Apple, tag=AppleDomain, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Apple_rules_50be57f093bd1fff.list, policy=Apple, tag=Apple, enabled=true
 # Global
-https://www.nsloon.com/openloon/import?rules=https://rule.kelee.one/Loon/GlobalMedia.lsr, policy=Global, tag=GlobalMedia, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GlobalMedia/GlobalMedia_Domain.list, policy=Global, tag=GlobalMediaDomain, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/Global_rules_b5f3bb33d8a4698a.list, policy=Global, tag=Global, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/GlobalMedia_rules_cbbbcb6dca56af83.list, policy=Global, tag=GlobalMedia, enabled=true
 # 国内 IP（ChinaASN）
-https://www.nsloon.com/openloon/import?rules=https://rule.kelee.one/Loon/ChinaASN.lsr, policy=DIRECT, tag=ChinaASN, enabled=true
+https://magicrule.pages.dev/data/_shared/artifacts/ChinaASN_rules_4404b37b2d7a7437.list, policy=DIRECT, tag=ChinaASN, enabled=true
 
 [Rewrite]
 
 [Plugin]
-https://nys4f2st.nvidia.cn.com:8443/tag.sgmodule, enabled=true
+https://nys4f2st.nvidia.cn.com:8443/tag.sgmodule, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TAG.png, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Node_detection_tool.lpx, enabled=true
 https://raw.githubusercontent.com/Tartarus2014/Loon-Script/refs/heads/master/Plugin/Block/hgdj.lpx, enabled=true
 https://raw.githubusercontent.com/ios151/Rewrite/refs/heads/main/dev-loopback/modules/dev-loopback.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Auto_Join_TF.lpx, enabled=false
 https://kelee.one/Tool/Loon/Lpx/VideoGo_remove_ads.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/FleaMarket_remove_ads.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Taobao_remove_ads.lpx, enabled=true
