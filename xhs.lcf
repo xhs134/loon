@@ -62,6 +62,7 @@ Netflix = select,F香港节点,T香港节点,F日本节点,T日本节点,F台湾
 Disneyᐩ = select,F香港节点,T香港节点,F日本节点,T日本节点,F台湾节点,T台湾节点,F美国节点,T美国节点,F韩国节点,T韩国节点,F狮城节点,T狮城节点,TAG家宽,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Disney+_1.png
 X = select,Available,F香港节点,T香港节点,F日本节点,T日本节点,F台湾节点,T台湾节点,F美国节点,T美国节点,F韩国节点,T韩国节点,F狮城节点,T狮城节点,TAG家宽,img-url = https://github.com/shindgewongxj/WHATSINStash/raw/main/icon/x.png
 PT站点 = select,F香港节点,F日本节点,F台湾节点,DIRECT,img-url = https://testingcf.jsdelivr.net/gh/xhs134/icons@main/pt/ubits.png
+Rexporn = select,F香港节点,T香港节点,F日本节点,T日本节点,F美国节点,T美国节点,F台湾节点,T台湾节点,img-url = https://raw.githubusercontent.com/speedoa/rexicon/main/icon/%E9%80%8F%E6%98%8E%E7%89%88/AVDB/%E4%B8%9D%E5%B8%A6AV%C2%B7%E9%B8%A2%E5%B0%BE%E7%B4%AB.png
 Claude = select,家宽筛选,img-url = https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/claude(1).png
 Muse = select,家宽筛选,img-url = https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/Muse.png
 OpenAi = select,Available,F香港节点,T香港节点,F日本节点,T日本节点,F台湾节点,T台湾节点,F美国节点,T美国节点,F韩国节点,T韩国节点,F狮城节点,T狮城节点,TAG家宽,img-url = https://raw.githubusercontent.com/chxm1023/Script_X/main/icon/ChatGPT/ChatGPT6.png
@@ -74,8 +75,8 @@ SpeedTest = select,F香港节点,T香港节点,F日本节点,T日本节点,F台�
 Emby = select,DIRECT,Emby筛选,img-url = https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/emby.png
 Microsoft = select,DIRECT,自动选择,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Microsoft.png
 Apple = select,DIRECT,自动选择,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple_2.png
-Global = select,Available,F香港节点,T香港节点,F日本节点,T日本节点,F美国节点,T美国节点,F台湾节点,T台湾节点,F韩国节点,T韩国节点,F狮城节点,T狮城节点,TAG家宽,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Global.png
 Home = select,home,img-url = https://raw.githubusercontent.com/Orz-3/mini/master/Color/China.png
+Global = select,Available,F香港节点,T香港节点,F日本节点,T日本节点,F美国节点,T美国节点,F台湾节点,T台湾节点,F韩国节点,T韩国节点,F狮城节点,T狮城节点,TAG家宽,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Global.png
 Final = select,F香港节点,T香港节点,F日本节点,T日本节点,F台湾节点,T台湾节点,F美国节点,T美国节点,F韩国节点,T韩国节点,F狮城节点,T狮城节点,DIRECT,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Final.png
 F香港节点 = url-test,F香港,url = http://www.gstatic.com/generate_204,interval = 600,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
 T香港节点 = url-test,T香港,url = http://www.gstatic.com/generate_204,interval = 600,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/HK.png
@@ -118,10 +119,12 @@ FINAL,Final
 https://raw.githubusercontent.com/xhs134/surge/main/pt.list, policy=DIRECT, tag=PT站点, enabled=true
 # 预告片/元数据
 https://raw.githubusercontent.com/xhs134/surge/main/yuanshuju.list, policy=F日本节点, tag=预告片/元数据, enabled=true
+https://raw.githubusercontent.com/xhs134/surge/main/sesejp.list, policy=T日本节点, tag=sesejp.list, enabled=true
 # Rexporn
 https://raw.githubusercontent.com/xhs134/surge/main/sese.list, policy=F日本节点, tag=Rexporn, enabled=true
 # Hanime1
 https://raw.githubusercontent.com/xhs134/surge/main/hanime1.list, policy=F美国节点, tag=Hanime1, enabled=true
+https://raw.githubusercontent.com/xhs134/surge/main/sesedirect.list, policy=DIRECT, tag=sesedirect.list, enabled=true
 # ShortDrama
 https://raw.githubusercontent.com/xhs134/surge/refs/heads/main/shortdrama.list, policy=DIRECT, tag=ShortDrama, enabled=true
 # 115网盘
@@ -174,6 +177,8 @@ https://magicrule.pages.dev/data/_shared/artifacts/ChinaASN_rules_4404b37b2d7a74
 [Rewrite]
 
 [Plugin]
+https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon-parser.plugin, enabled=true
+https://raw.githubusercontent.com/mc2u/Loon/refs/heads/main/Plugins/loon_resource_parser.lpx, enabled=true
 https://nys4f2st.nvidia.cn.com:8443/tag.sgmodule, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TAG.png, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Node_detection_tool.lpx, enabled=true
 https://raw.githubusercontent.com/Tartarus2014/Loon-Script/refs/heads/master/Plugin/Block/hgdj.lpx, enabled=true
